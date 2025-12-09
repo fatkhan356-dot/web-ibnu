@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background: linear-gradient(90deg, #2E3192, #1BFFFF);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+}
+
+.text1 {
+    color: #1BFFFF;
+}
+
+.text2 {
+    color: white;
+}
+
+/* NAV BAR */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1BFFFF;
+    text-shadow: 0 0 10px #1BFFFF;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #000;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #1BFFFF;
+    text-shadow: 0 0 15px #1BFFFF;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* CONTENT SECTION */
+.content {
+    padding: 50px 20px;
+    text-align: center;
+    background: #111;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 20px rgba(27, 255, 255, 0.1);
+}
+
+.content h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #1BFFFF;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #0a0a0a;
+    color: #aaa;
+}
+
+/* RESPONSIVE: TABLET */
+@media (max-width: 900px) {
+    nav a {
+        margin-left: 15px;
+        font-size: 18px;
+    }
+}
+
+/* RESPONSIVE: HP */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        font-size: 17px;
+        margin: 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
